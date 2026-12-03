@@ -5,7 +5,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-jakub--janik.vercel.app-0f5257?style=for-the-badge&logo=vercel&logoColor=white)](https://jakub-janik.vercel.app/en)
 [![Book a call](https://img.shields.io/badge/Book_a_30--min_call-f0703f?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendar.app.google/RHUub2WM4E7yCyqX6)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-janik--jakub-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/janik-jakub)
-[![Email](https://img.shields.io/badge/Email-JJanik2k%40gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=white)](mailto:JJanik2k@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hakendev%40gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hakendev@gmail.com)
 
 </div>
 
@@ -69,6 +69,6 @@ Most of these are commits to private company repositories.
 
 <div align="center">
 
-Doing the same thing by hand every week? [Book a 30-minute call](https://calendar.app.google/RHUub2WM4E7yCyqX6) or [write to me](mailto:JJanik2k@gmail.com).
+Doing the same thing by hand every week? [Book a 30-minute call](https://calendar.app.google/RHUub2WM4E7yCyqX6) or [write to me](mailto:hakendev@gmail.com).
 
 </div>
